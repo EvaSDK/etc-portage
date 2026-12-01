@@ -2,6 +2,13 @@
 #
 # Runs extra code per phase.
 
+if [[ ${FEATURES} == *ccache* && ${EBUILD_PHASE_FUNC} == src_* ]]; then
+	if [[ ${CCACHE_DIR} == /var/cache/ccache ]]; then
+		export CCACHE_DIR=${CCACHE_DIR}/${CATEGORY}-${PN}
+		mkdir -p "${CCACHE_DIR}" || die
+	fi
+fi
+
 _run_hooks() {
 	local hook basedir hook
 	phase="$1"
