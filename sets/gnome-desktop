@@ -36,5 +36,6 @@ sci-geosciences/gnome-maps
 app-dicts/verbiste
 gnome-extra/eiciel
 net-misc/rygel
+net-news/newsflash
 net-p2p/transmission-remote-gtk
 www-client/firefox
