@@ -1,0 +1,4 @@
+# All bundle ggml
+app-accessibility/whisper-cpp enable-ccache.conf
+sci-ml/llama-cpp enable-ccache.conf
+sci-ml/ggml enable-ccache.conf
