@@ -16,7 +16,6 @@ app-office/gnumeric
 app-office/gnucash
 # Gnome extras
 app-misc/bijiben
-app-misc/gnote
 app-text/papers
 gnome-extra/gnome-calendar
 gnome-extra/gnome-characters
